@@ -33,3 +33,14 @@ Al momento c'è solo una versione di questa bacheca che in futuro si dovrebbe po
 ## Personalizzare la bacheca
 
 Al momento la personalizzazione deve essere fatta manualmente intervenendo sul codice della pagina html, in particolare negli script JavaScript inclusi al suo interno. In futuro potrebbe essere utile avere uno script python che a seconda delle richieste sulla lingua, i tipi di elementi di lavoro, le priorità, gli stati, ecc., genera una versione personalizzata e pronta di questa bacheca.
+
+## Idee per sviluppi futuri
+
+- La classificazione delle storie utente in epiche è stata tralasciata perché per piccoli progetti è poco utile, ma si potrebbe aggiungere.
+- Il nome del creatore o dell'assegnatario, oltre ad essere precompilato se è unico, andrebbe suggerito tra tutti quelli attualmente esistenti, con la possibilità di scrivere uno nuovo ovviamente.
+- Selezionando lo stato "sospeso" o "bloccato" si dovrebbe poter inserire una nota che spieghi il motivo dell'impedimento. Attualmente si può modificare la descrizione estesa e aggiungere lì informazioni utili sugli attuali problemi correnti.
+- Un campo per la stima dei punti delle storie utente potrebbe tornare utile e andrebbe reso disponibile (comunque facoltativo).
+- Quando una check list viene scritta, si possono aggiungere ed eliminare sotto attività, ma non si possono ordinare, servono due pulsanti per spostare su e già le sotto attività nella check list.
+- Lo stato delle sotto attività si può modificare modificando l'intero elemento di lavoro, sarebbe comodo poter cliccare su di esso e cambiarlo velocemente.
+- La descrizione estesa accetta e interpreta il codice html, ma andrebbe limitato a pochi elementi sicuri (essendo un file locale non ci sono rischi, però si potrebbe pasticciare l'interfaccia grafica degli elementi di lavoro in bacheca). Inoltre, anziché una semplice area di testo, si potrebbe fornire qualche comando per gli stili in html più semplici e raccomandabili.
+- Una nuova scheda Kanban sarebbe utile per selezionare un singolo assegnatario e vedere tutte le sotto attività a suo carico non ancora completate. A seconda degli stati delle sotto attività verrebbero automaticamente incolonnate nel loro percorso di avanzamento.

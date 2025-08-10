@@ -33,3 +33,14 @@ Currently, there is only one version of this dashboard, which should be configur
 ## Customizing the dashboard
 
 Currently, customization must be done manually by modifying the html page code, specifically the JavaScript scripts included within it. In the future, it may be useful to have a Python script that generates a customized, ready-made version of this dashboard according to language requirements, work item types, priorities, statuses, etc.
+
+## Ideas for future development
+
+- Classifying user stories into epics has been omitted because it's not very useful for small projects, but it could be added.
+- The creator or assignee name, in addition to being pre-filled if unique, should be suggested from all currently existing names, with the option to write a new one, of course.
+- By selecting the "suspended" or "blocked" status, you should be able to add a note explaining the reason for the impediment. Currently, you can edit the extended description and add useful information about current issues.
+- A field for estimating user story points could be useful and should be made available (optional anyway).
+- When writing a checklist, you can add and delete subtasks, but you can't sort them; two buttons are needed to move subtasks up and down in the checklist.
+- The status of subtasks can be changed by editing the entire work item; it would be handy to be able to click on it and quickly change it.
+- The extended description accepts and interprets HTML code, but should be limited to a few safe elements (since it's a local file, there's no risk, but it could mess up the work item dashboard's graphical interface). Furthermore, instead of a simple text area, some simpler and more recommended HTML style controls could be provided.
+- A new Kanban tab would be useful for selecting a single assignee and viewing all their uncompleted subtasks. Depending on the status of the subtasks, they would be automatically sorted into columns along their progress path.
