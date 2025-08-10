@@ -1,0 +1,35 @@
+# Bacheca locale per Agile Scrum
+[![en](https://img.shields.io/badge/lang-en-blue.svg)](https://github.com/Silvan87/ScrumLocalDashboard/blob/master/README.md)
+[![it](https://img.shields.io/badge/lang-it-green.svg)](https://github.com/Silvan87/ScrumLocalDashboard/blob/master/README.it.md)
+
+In alternativa a piattaforme complesse, che richiedono un server, volevo una bacheca per supportare Agile Scrum in piccoli progetti personali. Volevo che fosse un semplice file html da integrare nei propri progetti, accompagnato con un file javascript contenente i dati di tutte le storie utente che si desidera creare. Proprio per la natura di questi progetti volontari che avanzano nel tempo libero, ho implementato una variante di [Agile Scrum](https://github.com/Silvan87/TaggedText/wiki/Agile-method-adopted-IT#agile-scrum) che ho chiamato [Slow Agile Scrum](https://github.com/Silvan87/TaggedText/wiki/Agile-method-adopted-IT#slow-agile-scrum), la cui differenza è che non c'è una scadenza di tempo per gli sprint e non serve stimare le storie utente. Nel link trovate una presentazione più dettgliata.
+
+## Come usare la bacheca e le caratteristiche principali
+
+Al momento c'è solo una versione di questa bacheca che in futuro si dovrebbe poter configurare in vari modi. Ecco le caratteristiche principali:
+- Bacheca progettata per lavorare con 2 lingue: inglese e italiano.
+- Presenta una scheda "Vision" dove descrivere l'obiettivo di medio e lungo termine del vostro progetto. Serve come una bussola per la direzione che volete seguire.
+- Tre schede sono dedicate al Done backlog, Product backlog, Sprint backlog.
+- Potete creare nuovi elementi con una maschera di inserimento oppure premere sull'ID degli elementi esistenti per modificarli o eliminarli.
+- Ciò che si crea è considerato in astratto un "elemento di lavoro" e può essere una storia utente, una richiesta di ristrutturazione del codice (refactoring), un difetto da correggere, un test da aggiungere, un'integrazione alla documentazione tecnica o un'integrazione al manuale dell'utente.
+- Tutti gli elementi di lavoro hanno la stessa struttura: ID (automatico), tipo di elemento, priorità, nome del creatore dell'elemento, ruolo del creatore, titolo in italiano e in inglese, descrizione estesa in italiano e in inglese, data di creazione, data di inizio dello sviluppo o presa in carico, data di fine (completamento di tutte le sotto attività). C'è anche una check list (lista di controllo) molto importante perché separa ed elenca tutte le specifiche attività che serve portare a termine per concludere ciascun elemento di lavoro.
+- Ogni elemento di lavoro ha due campi automatici e nascosti, l'ora UTC di quando è stato creato e dell'ultima modifica ricevuta, servono in futuro se si volesse combinare più versioni della stessa bacheca provenienti da diversi autori ed avere in automatico tutti gli elementi di lavoro al loro stato più aggiornato.
+- Ogni elemento della check list va creato con un titolo in italiano e in inglese, si inserisce il nome dell'assegnatario, il suo ruolo e lo stato della sotto attività.
+- La priorità può essere alta, media o bassa.
+- Creatori e assegnatari possono avere i seguenti ruoli: committente (o Product Owner o qualsiasi istanza che tramite feedback arriva dagli utenti finali), analista, sviluppatore, tester.
+- Lo stato delle sotto attività può essere: bozza, pronta da sviluppare, in sviluppo, da revisionare, in revisione, da testare, sotto test, da rilasciare, fatto, sospesa, bloccata.
+- I dati restano nella memoria volatile, non viene utilizzata la cache permanente del browser, quindi se create o modificate qualcosa, vicino alla voce "Scarica i dati" comparirà un triangolo di avvertimento che vi ricorda di dover salvare i dati per non perderli. Cliccando su questa voce verrà avviato un download contenente tutti i dati vecchi e nuovi e dovrete salvare questo file "work_items.js" sovrascrivendo quello vecchio nella stessa cartella del file html aperto. Il triangolo di avvertimento sparirà e, se aggiornate la pagina o riaprite il file dopo aver chiuso il browser, troverete tutti i dati aggiornati e permanenti.
+- Attenzione, per ragioni di sicurezza il browser non comunica alla pagina se avete annullato il salvataggio di "work_items.js" e il triangolo di avvertimento sparirà comunque (perché si suppone che avrete fatto 'salva' e non 'annulla'), in tal caso, dovete ripetere il salvataggio, oppure aggiornando la pagina o riaprendo il file perderete i progeressi inseriti.
+
+## Caratteristiche secondarie
+
+- La bacheca è responsiva anche se verosimilmente verrà usata solo su schermi grandi.
+- Quando si crea un nuovo elemento, la data di creazione viene compilata automaticamente con la data di oggi.
+- I campi data di inizio e di fine, mostrano un pulsante laterale 'OGGI', che se premuto inserisce nel rispettivo campo la data di oggi.
+- Se il creatore e/o l'assegnatario sono unici tra tutti i dati in bacheca, viene automaticamente inserito.
+- Quando si seleziona il ruolo del creatore, prima del titolo, verrà automaticamente aggiunta l'etichetta "Come creatore di contenuti," o "Come sviluppatore," ecc., così che potrete scrivere direttamente la richiesta o l'obiettivo dell'elemento di lavoro saltando il classico inizio del titolo di una storia utente. L'etichetta sarà subito visibile ricordandovi che non dovete fare questa aggiunta.
+- La lingua di default viene presa dalla lingua del browser, se la lingua del browser non è italiana, allora viene impostato l'inglese. Cliccando sulla bandierina sopra il menu a schede, potete impostare la lingua desiderata.
+
+## Personalizzare la bacheca
+
+Al momento la personalizzazione deve essere fatta manualmente intervenendo sul codice della pagina html, in particolare negli script JavaScript inclusi al suo interno. In futuro potrebbe essere utile avere uno script python che a seconda delle richieste sulla lingua, i tipi di elementi di lavoro, le priorità, gli stati, ecc., genera una versione personalizzata e pronta di questa bacheca.
