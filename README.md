@@ -10,6 +10,7 @@ Currently, there is only one version of this dashboard, which should be configur
 - The dashboard is designed to work in two languages: English and Italian.
 - It features a "Vision" tab where you can describe the medium and long-term goal of your project. It serves as a compass for the direction you want to take.
 - Three tabs are dedicated to the Done backlog, Product backlog, and Sprint backlog.
+- Sorting into the various backlogs is automatic. If all subtasks show the "done" status, then the work item will appear in the Done backlog, and they will be sorted by ID (effectively corresponding to a chronological order of creation of the work items). If at least one of the subtasks shows one of these statuses: in progress, ready to review, in review, to be tested, in testing, or ready to release, then it will appear in the Sprint backlog. Therefore, to move a work item to the Sprint backlog, even if development hasn't started at that moment but will be the next step in the immediate future, set the status to "in progress." In all other cases, the work item will appear in the Product backlog (i.e. the statuses: draft, ready to develop, suspended, and blocked). In the last two backlogs, sorting is based first on priority and then on ID.
 - You can create new items using an input form or click on the ID of existing items to edit or delete them.
 - What you create is considered an abstract "work item" and it can be a user story, a code refactoring request, a defect to be fixed, a test to be added, an addition to the technical documentation, or an addition to the user manual.
 - All work items have the same structure: ID (automatic), item type, priority, name of the item's creator, creator's role, title in Italian and English, extended description in Italian and English, creation date, start date of the development, and end date (completion of all subtasks). There's also a very important checklist, which separates and lists all the specific tasks that need to be completed to complete each work item.
@@ -29,6 +30,7 @@ Currently, there is only one version of this dashboard, which should be configur
 - If the creator and/or assignee are unique among all the data in the dashboard, it is automatically inserted.
 - When you select the creator role, the label "As a content creator," or "As a developer," etc., will automatically be added before the title, allowing you to directly write the request or goal of the work item, skipping the typical beginning of a user story title. The label will be immediately visible, reminding you that you don't need to add this addition.
 - The default language is taken from the browser language; if the browser language is not Italian, then English is set. By clicking the flag above the tabbed menu, you can set the desired language.
+- When writing an extended description, you can include two line breaks, which will be interpreted as paragraph separations. The HTML code you enter will be interpreted, but it's recommended to use it sparingly, just for simple styling or a list.
 
 ## Customizing the dashboard
 
