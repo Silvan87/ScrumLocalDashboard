@@ -6,7 +6,7 @@ As an alternative to complex platforms that require a server, I wanted a dashboa
 
 ## How to use the dashboard and its main features
 
-Currently, there is only one version of this dashboard, which should be configurable in various ways in the future. Here are the main features:
+Currently, there is only one version of this dashboard, which should be configurable in various ways in the future. The "Software Analysis.html" and "work_items.js" files should be placed together in a folder in your project and worked on directly in the browser by opening the HTML file. Here are the main features:
 - The dashboard is designed to work in two languages: English and Italian.
 - It features a "Vision" tab where you can describe the medium and long-term goal of your project. It serves as a compass for the direction you want to take. Currently, you need to manually open the "work_items.js" file and edit the "vision" field with the first string in Italian and the second in English.
 - Three tabs are dedicated to the Done backlog, Product backlog, and Sprint backlog.

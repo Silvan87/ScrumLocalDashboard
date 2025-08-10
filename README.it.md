@@ -6,7 +6,7 @@ In alternativa a piattaforme complesse, che richiedono un server, volevo una bac
 
 ## Come usare la bacheca e le caratteristiche principali
 
-Al momento c'è solo una versione di questa bacheca che in futuro si dovrebbe poter configurare in vari modi. Ecco le caratteristiche principali:
+Al momento c'è solo una versione di questa bacheca che in futuro si dovrebbe poter configurare in vari modi. I file "Software Analysis.html" e "work_items.js" vanno collocati insieme in una cartella del proprio progetto e si lavora direttamente sul browser aprendo il file html. Ecco le caratteristiche principali:
 - Bacheca progettata per lavorare con 2 lingue: inglese e italiano.
 - Presenta una scheda "Vision" dove descrivere l'obiettivo di medio e lungo termine del vostro progetto. Serve come una bussola per la direzione che volete seguire. Attualmente è necessario aprire manualmente il file "work_items.js" ed editare il campo "vision" con la prima stringa in italiano e la seconda in inglese.
 - Tre schede sono dedicate al Done backlog, Product backlog, Sprint backlog.
